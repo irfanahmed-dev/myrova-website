@@ -9,6 +9,7 @@
 - WhatsApp bots that reply instantly, qualify buyers and book site visits
 - AI chatbots and agents for real estate websites
 - CRM setup with automatic follow-up
+- Caller Trust Fix: sales calls that show the company name instead of "Spam" on Truecaller, Airtel and Jio (DLT registration, TRAI 140-series number, verified business caller ID, WhatsApp before each call)
 
 ## Facts
 - Founder: Irfan Ahmed
