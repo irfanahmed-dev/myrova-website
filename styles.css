@@ -175,3 +175,21 @@ body::before { content: ""; position: fixed; inset: 0; z-index: var(--z-raised);
 .nav .btn { margin-left: auto; }
 .nav nav + .btn { margin-left: 0; }
 @media (max-width: 860px) { .nav nav + .btn { margin-left: auto; } }
+
+/* unslop polish (unslop by @heydamir, CC BY 4.0): quiet chrome, one moment (the 23:04 enquiry) */
+body::before { content: none; }
+.nav { background: var(--color-paper); backdrop-filter: none; }
+.hero, .close { background: var(--color-paper); }
+h2::before { content: none; }
+.step { background: var(--color-paper-2); transition: border-color var(--dur-short) var(--ease-out); }
+.step:hover { transform: none; border-color: var(--color-rule-2); }
+.step svg { width: 20px; height: 20px; stroke: var(--color-ink-2); stroke-width: 1.5; }
+.index li:hover { background: var(--color-paper-2); }
+.chat { border-top: var(--rule-hair) solid var(--color-rule-2); }
+.chat .msg--out { border-color: var(--color-accent); }
+.path--fast li { box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.path--fast li:last-child { box-shadow: inset 0 0 0 1px var(--color-accent); color: var(--color-accent-2); }
+.portrait { border-color: var(--color-rule); }
+.hero__copy { animation: rise var(--dur-long) var(--ease-out) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .hero__copy { animation: none; } }
