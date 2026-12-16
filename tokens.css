@@ -21,15 +21,15 @@
   --tracking-display: -0.015em; --display-weight: 400;
 }
 
-/* Myrova brand drop over Lumen: Desert Sand ground, sand-gold signal, cream ink, Montserrat (owner's brand) */
+/* Myrova brand drop over Lumen: Electric Cyan (owner's pick), deep ocean ground, cyan signal, ice ink, Montserrat */
 :root {
-  --color-paper: #2A1C14; --color-paper-2: #3E2A1F; --color-paper-3: #4F3524;
-  --color-ink: #FFF6E8; --color-ink-2: #F4D9B6; --color-muted: #C9AB88;
-  --color-rule: #5A3E2B; --color-rule-2: #7A5638; --rule-blueprint: rgb(255 246 232 / 0.05);
-  --color-accent: #D9A870; --color-accent-2: #F4D9B6; --color-accent-ink: #2A1C14; --color-accent-soft: rgb(217 168 112 / 0.14);
-  --color-focus: #F4D9B6;
+  --color-paper: #001620; --color-paper-2: #001F2E; --color-paper-3: #00293B;
+  --color-ink: #E6FCFF; --color-ink-2: #B5E6F2; --color-muted: #7FB3C4;
+  --color-rule: #0A3446; --color-rule-2: #14506A; --rule-blueprint: rgb(230 252 255 / 0.05);
+  --color-accent: #00C2FF; --color-accent-2: #7BEFFF; --color-accent-ink: #001620; --color-accent-soft: rgb(0 194 255 / 0.12);
+  --color-focus: #7BEFFF;
   --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif; --font-body: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: ui-monospace, "SFMono-Regular", Menlo, monospace;
   --tracking-display: -0.02em; --display-weight: 600;
-  --shadow-card: 0 28px 64px -30px rgb(15 8 4 / 0.85);
+  --shadow-card: 0 28px 64px -30px rgb(0 6 10 / 0.85);
 }
