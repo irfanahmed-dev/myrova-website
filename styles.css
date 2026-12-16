@@ -5,8 +5,8 @@
 /* waive 38iii: the theme names the one accented verb in the hero head as its signature; it appears once */
 /* waive 58: the FAQ answers are written for Google AI Overviews, ChatGPT and Perplexity (AEO/GEO); the owner asked for search visibility */
 /* waive theme-type: owner's brand font Montserrat replaces Instrument Serif and Geist; heads stay sentence case for Montserrat */
-@import url("./tokens.css");
-@import url("./base.css");
+@import url("./tokens.css?v=sand1");
+@import url("./base.css?v=sand1");
 
 @font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/playfair-latin.woff2") format("woff2"); }
 @font-face { font-family: "Montserrat"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/montserrat-latin.woff2") format("woff2"); }
