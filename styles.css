@@ -5,8 +5,8 @@
 /* waive 38iii: the theme names the one accented verb in the hero head as its signature; it appears once */
 /* waive 58: the FAQ answers are written for Google AI Overviews, ChatGPT and Perplexity (AEO/GEO); the owner asked for search visibility */
 /* waive theme-type: owner's brand font Montserrat replaces Instrument Serif and Geist; heads stay sentence case for Montserrat */
-@import url("./tokens.css?v=cyan2");
-@import url("./base.css?v=cyan2");
+@import url("./tokens.css?v=cyan3");
+@import url("./base.css?v=cyan3");
 
 @font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/playfair-latin.woff2") format("woff2"); }
 @font-face { font-family: "Montserrat"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/montserrat-latin.woff2") format("woff2"); }
@@ -94,7 +94,7 @@ a:hover { color: var(--color-accent); }
 
 /* footer: index columns */
 .foot { border-top: var(--rule-hair) solid var(--color-rule); padding-block: var(--section-gap-s) var(--space-xl, 32px); }
-.foot__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap-columns); }
+.foot__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .foot h3 { font-size: var(--text-sm); color: var(--color-muted); font-weight: 400; letter-spacing: 0; margin-bottom: var(--space-sm); }
 .foot a { display: block; text-decoration: none; margin-bottom: var(--space-xs); }
 .foot__mark { font-size: var(--text-xl); font-weight: 600; margin-bottom: var(--space-xs); }
