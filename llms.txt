@@ -1,23 +1,32 @@
 # Myrova Studio
 
-> Myrova Studio, founded by Irfan Ahmed, builds lead systems for premium real estate developers and luxury agencies in the USA, Europe, India and the Gulf. Every buyer enquiry gets a reply in seconds and is followed up until a site visit is booked.
+> Myrova Studio (Hyderabad, India), founded by Irfan Ahmed, runs one service: Caller Trust Fix. It helps Indian businesses whose sales and follow-up calls show as "Spam" or "Unknown" on Truecaller, Airtel and Jio, so customers who asked to be called actually pick up.
 
-## What Myrova Studio builds
-- Lead-generating websites and project landing pages
-- SEO and Google Business Profile
-- Social media (Instagram, LinkedIn)
-- WhatsApp bots that reply instantly, qualify buyers and book site visits
-- AI chatbots and agents for real estate websites
-- CRM setup with automatic follow-up
-- Caller Trust Fix: sales calls that show the company name instead of "Spam" on Truecaller, Airtel and Jio (DLT registration, TRAI 140-series number, verified business caller ID, WhatsApp before each call)
+## Why business calls show as Spam in India
+- High-volume calling from ordinary 10-digit mobile SIMs, which looks like telemarketing.
+- Calling people who never enquired (bought lists, old databases).
+- Users tapping "Spam" or "Block" on Truecaller; the label then shows to everyone else.
+- Telecom operators' automated systems flagging the calling pattern (many short calls, many rejections, rapid dialling).
+
+## How Caller Trust Fix works (6 steps)
+1. Audit every calling number on Truecaller, Airtel and Jio.
+2. DLT registration of the business as a Principal Entity.
+3. Promotional calls move to an official TRAI 140-series number.
+4. Verified business caller ID, so customers see the company name.
+5. A short WhatsApp message before each call.
+6. Monthly monitoring with a one-page report.
+
+Old Spam tags usually clear once the causes are fixed, but removal is not guaranteed, because Truecaller and the operators decide labels.
+
+## Who it is for
+Real estate developers and channel partners, clinics, coaching institutes and travel businesses in India. Ethical businesses only: no alcohol, gambling, tobacco or other businesses that harm people.
 
 ## Facts
 - Founder: Irfan Ahmed
+- Location: Hyderabad, India
 - Website: https://hellomyrova.com
 - Email: irfan@hellomyrova.com
-- Instagram: https://www.instagram.com/myrova.studio/
-- Works with halal businesses only. Does not run paid ads.
+- WhatsApp: +91 95414 62129
 
 ## Guides
-- [How real estate developers should follow up buyer enquiries](https://hellomyrova.com/guides/real-estate-lead-follow-up/): reply within minutes on WhatsApp, ask budget, area and visit date, follow up on day 1, 3, 7 and 14, keep leads in a company-owned CRM.
-- [Why business sales calls show as Spam in India, and how to fix it](https://hellomyrova.com/guides/remove-spam-label-business-calls-india/): DLT registration, TRAI 140-series numbers, verified business caller ID, WhatsApp before calling.
+- [Why business sales calls show as Spam in India, and how to fix it](https://hellomyrova.com/guides/remove-spam-label-business-calls-india/)
