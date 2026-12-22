@@ -30,3 +30,4 @@ Real estate developers and channel partners, clinics, coaching institutes and tr
 
 ## Guides
 - [Why business sales calls show as Spam in India, and how to fix it](https://hellomyrova.com/guides/remove-spam-label-business-calls-india/)
+- [TRAI's 2026 spam rules: what changes for businesses that call customers](https://hellomyrova.com/guides/trai-2026-spam-rules-business-calls/): spam reports reach the DLT platform, AI flagging by operators, disconnection after repeated complaints, 140/1600/1601 protected from app spam-tagging, automated calls must be declared.
